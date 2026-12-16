@@ -1,28 +1,28 @@
 class Voidhash < Formula
   desc "Manage your Voidhash projects from the terminal"
   homepage "https://voidhash.com/docs/cli"
-  version "0.4.0"
+  version "0.6.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/voidhashcom/voidhash/releases/download/cli-v0.4.0/voidhash_0.4.0_darwin_arm64.tar.gz"
-      sha256 "39674d16da88bd0f44b8f8757f4c6b097f98dbc62ef51c2c01beb0b8a9952a08"
+      url "https://github.com/voidhashcom/voidhash/releases/download/cli-v0.6.0/voidhash_0.6.0_darwin_arm64.tar.gz"
+      sha256 "c43028508f38bcc3bb62105b20077777d4cf02657377c91ee2844bae81db9f4a"
     end
     on_intel do
-      url "https://github.com/voidhashcom/voidhash/releases/download/cli-v0.4.0/voidhash_0.4.0_darwin_amd64.tar.gz"
-      sha256 "8af559b533c8f9c14502d93ef4594f6768ecce7f691dc35dfe8e1ce4060afa36"
+      url "https://github.com/voidhashcom/voidhash/releases/download/cli-v0.6.0/voidhash_0.6.0_darwin_amd64.tar.gz"
+      sha256 "c200222c5eaf0d8489d88ba0c23a922511864b4649ef13c93abadea69b78735a"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/voidhashcom/voidhash/releases/download/cli-v0.4.0/voidhash_0.4.0_linux_arm64.tar.gz"
-      sha256 "944132ed1159b6eb60f3c8f75b648db83810a72f0e7a5fbde5e315b600c6664d"
+      url "https://github.com/voidhashcom/voidhash/releases/download/cli-v0.6.0/voidhash_0.6.0_linux_arm64.tar.gz"
+      sha256 "9f18c0f160fc16afb4ec29d9bb6b2e88e193631096220a36d1e54000da23ae1f"
     end
     on_intel do
-      url "https://github.com/voidhashcom/voidhash/releases/download/cli-v0.4.0/voidhash_0.4.0_linux_amd64.tar.gz"
-      sha256 "0e38d2b728d35591f5fb02693a155ae462de5b9263c588f6d1de93f2fe02ba87"
+      url "https://github.com/voidhashcom/voidhash/releases/download/cli-v0.6.0/voidhash_0.6.0_linux_amd64.tar.gz"
+      sha256 "4d86286e76ac7e6ebe0015ff74652df1fe7fcd4ba255ba1ea9545e8eab46691b"
     end
   end
 
